@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="#inicio" aria-label="Valdeir Ribeiro, início"><span>Valdeir</span><b>Ribeiro</b></a>
+        <a className="brand-logo" href="#inicio" aria-label="Valdeir Ribeiro, início"><img src="/valdeir-ribeiro-logo.png" alt="Valdeir Ribeiro" /></a>
         <nav aria-label="Navegação principal">
           <a href="#livro">O livro</a><a href="#autor">O autor</a>
           <a className="header-order" href={amazonUrl} target="_blank" rel="noreferrer">Comprar agora <span>↗</span></a>

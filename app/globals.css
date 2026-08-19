@@ -22,6 +22,8 @@ em { color: var(--red); font-weight: 400; }
 }
 .wordmark { display: inline-flex; gap: 8px; align-items: baseline; font-family: Georgia, serif; font-size: 22px; letter-spacing: -.04em; }
 .wordmark b { color: #c9242c; font-style: italic; font-weight: 400; }
+.brand-logo { display: inline-flex; align-items: center; flex: 0 0 auto; line-height: 0; }
+.brand-logo img { width: auto; height: 50px; }
 .site-header nav { display: flex; align-items: center; gap: 34px; font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
 .site-header nav > a:not(.header-order) { color: rgba(255,255,255,.65); }
 .header-order { display: flex; align-items: center; gap: 26px; padding: 15px 18px; border: 1px solid rgba(255,255,255,.48); transition: .25s ease; }
@@ -177,6 +179,7 @@ footer .wordmark { color: #fff; font-size: 19px; text-transform: none; letter-sp
 @media (max-width: 600px) {
   .site-header { padding: 0 20px; }
   .site-header .wordmark { font-size: 18px; }
+  .brand-logo img { height: 42px; }
   .header-order { padding: 12px 13px; gap: 12px; }
   .hero-book-wrap { min-height: min(52svh, 500px); padding: 38px 20px 45px; overflow: hidden; }
   .outline-question { left: -1%; top: 6%; font-size: min(112vw, 440px); -webkit-text-stroke-color: rgba(187,30,39,.28); }
