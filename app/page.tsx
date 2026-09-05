@@ -1,3 +1,5 @@
+import { TrackedExternalLink } from "./components/TrackedExternalLink";
+
 const amazonUrl = "https://www.amazon.com.br/s?k=Quanto+Custa+Sua+Paz+Valdeir+Ribeiro";
 
 const pillars = [
@@ -13,7 +15,7 @@ export default function Home() {
         <a className="brand-logo" href="#inicio" aria-label="Valdeir Ribeiro, início"><img src="/valdeir-ribeiro-logo.png" alt="Valdeir Ribeiro" /></a>
         <nav aria-label="Navegação principal">
           <a href="#livro">O livro</a><a href="#autor">O autor</a>
-          <a className="header-order" href={amazonUrl} target="_blank" rel="noreferrer">Comprar agora <span>↗</span></a>
+          <TrackedExternalLink className="header-order" href={amazonUrl} target="_blank" rel="noreferrer" intent="purchase" cta="header_comprar">Comprar agora <span>↗</span></TrackedExternalLink>
         </nav>
       </header>
 
@@ -30,7 +32,7 @@ export default function Home() {
           <p className="hero-genre">Uma jornada de perdão, cura e transformação.</p>
           <blockquote>“A paz que eu encontrei<br />pode alcançar você.”<cite>Valdeir Ribeiro</cite></blockquote>
           <div className="hero-order-row">
-            <a className="primary-link" href={amazonUrl} target="_blank" rel="noreferrer">Comprar na Amazon <span>↗</span></a>
+            <TrackedExternalLink className="primary-link" href={amazonUrl} target="_blank" rel="noreferrer" intent="purchase" cta="hero_amazon">Comprar na Amazon <span>↗</span></TrackedExternalLink>
             <div><small>Impresso</small><b>R$ 89,90</b></div><div><small>Digital</small><b>Kindle</b></div>
           </div>
         </div>
@@ -65,12 +67,12 @@ export default function Home() {
       <section className="pullquote">
         <p className="section-kicker">Uma pergunta capaz de mudar tudo</p>
         <blockquote>“Quanto custa continuar carregando dores, mágoas e feridas que já deveriam ter ficado para trás?”</blockquote>
-        <a className="round-arrow" href={amazonUrl} target="_blank" rel="noreferrer" aria-label="Comprar o livro na Amazon">↗</a>
+        <TrackedExternalLink className="round-arrow" href={amazonUrl} target="_blank" rel="noreferrer" aria-label="Comprar o livro na Amazon" intent="purchase" cta="pullquote_amazon">↗</TrackedExternalLink>
       </section>
 
       <section className="story-cta">
         <div><p className="section-kicker red">Entre nesta história</p><h2>O perdão não muda o que aconteceu.<br /><em>Muda quem você se torna depois.</em></h2></div>
-        <div className="story-cta-action"><p>Comece hoje uma jornada de cura, reconciliação e liberdade interior.</p><a className="primary-link dark" href={amazonUrl} target="_blank" rel="noreferrer">Comprar agora <span>↗</span></a></div>
+        <div className="story-cta-action"><p>Comece hoje uma jornada de cura, reconciliação e liberdade interior.</p><TrackedExternalLink className="primary-link dark" href={amazonUrl} target="_blank" rel="noreferrer" intent="purchase" cta="story_comprar">Comprar agora <span>↗</span></TrackedExternalLink></div>
       </section>
 
       <section className="author" id="autor">
@@ -80,13 +82,13 @@ export default function Home() {
           <p className="section-kicker red">Empresário, escritor e homem de fé</p><h2>Sobre<br /><em>Valdeir Ribeiro</em></h2>
           <p className="author-lead">Conhecido por uma trajetória de vida marcada por superações e conquistas, Valdeir encontrou na fé cristã a força para superar obstáculos e libertar o perdão.</p>
           <p>Sua história é um testemunho vivo do poder de Deus para restaurar vidas e transformar destinos. Hoje, dedica sua caminhada a inspirar pessoas a encontrarem propósito em meio às dificuldades, mostrando que, com fé, é possível reconstruir e seguir em frente.</p>
-          <a className="social-link" href="https://www.instagram.com/eusouvaldeirribeiro/" target="_blank" rel="noreferrer">Siga @eusouvaldeirribeiro <span>↗</span></a>
+          <TrackedExternalLink className="social-link" href="https://www.instagram.com/eusouvaldeirribeiro/" target="_blank" rel="noreferrer" intent="social" cta="author_instagram">Siga @eusouvaldeirribeiro <span>↗</span></TrackedExternalLink>
         </div>
       </section>
 
       <section className="final-cta">
         <div className="final-book"><img src="/livro-capa.webp" alt="Livro Quanto custa sua paz?" /></div>
-        <div className="final-copy"><p className="section-kicker">Já disponível</p><h2>Quanto custa<br /><em>sua paz?</em></h2><p>A jornada do perdão que transforma vidas.</p><div className="final-meta"><span>Livro impresso, R$ 89,90</span><span>eBook Kindle</span></div><a className="primary-link light" href={amazonUrl} target="_blank" rel="noreferrer">Comprar na Amazon <span>↗</span></a></div>
+        <div className="final-copy"><p className="section-kicker">Já disponível</p><h2>Quanto custa<br /><em>sua paz?</em></h2><p>A jornada do perdão que transforma vidas.</p><div className="final-meta"><span>Livro impresso, R$ 89,90</span><span>eBook Kindle</span></div><TrackedExternalLink className="primary-link light" href={amazonUrl} target="_blank" rel="noreferrer" intent="purchase" cta="final_amazon">Comprar na Amazon <span>↗</span></TrackedExternalLink></div>
       </section>
 
       <footer><div className="wordmark"><span>Valdeir</span><b>Ribeiro</b></div><p>Quanto custa sua paz?, a jornada do perdão que transforma vidas.</p><p>© 2026, todos os direitos reservados</p></footer>

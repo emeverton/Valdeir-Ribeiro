@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { AnalyticsProvider } from "./components/AnalyticsProvider";
+import { TrackingScripts } from "./components/TrackingScripts";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -8,5 +11,15 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pt-BR"><body>{children}</body></html>;
+  return (
+    <html lang="pt-BR">
+      <body>
+        <TrackingScripts />
+        <Suspense fallback={null}>
+          <AnalyticsProvider />
+        </Suspense>
+        {children}
+      </body>
+    </html>
+  );
 }

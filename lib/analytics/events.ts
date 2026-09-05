@@ -1,0 +1,15 @@
+export const ANALYTICS_EVENTS = {
+  pageView: "page_view",
+  viewItem: "view_item",
+  viewContent: "ViewContent",
+  generateLead: "generate_lead",
+  lead: "Lead",
+  contact: "contact",
+  contactMeta: "Contact",
+  formStart: "form_start",
+  formSubmit: "form_submit",
+  purchaseClick: "purchase_click",
+  purchaseClickMeta: "PurchaseClick",
+  whatsappClick: "whatsapp_click",
+  outboundClick: "outbound_click",
+} as const;
